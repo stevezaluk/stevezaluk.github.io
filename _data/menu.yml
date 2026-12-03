@@ -1,0 +1,19 @@
+# Home page menu for the "no style, please!" theme.
+# See https://github.com/riggraz/no-style-please#customize-the-menu
+entries:
+  - title: info
+    entries:
+      - title: about
+        url: about.html
+      - title: github
+        url: https://github.com/stevezaluk
+
+  - title: recent posts
+    post_list:
+      limit: 5
+      show_more: true
+      show_more_text: See archive...
+      show_more_url: archive.html
+
+  - title: rss
+    url: feed.xml
