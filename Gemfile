@@ -1,21 +1,19 @@
 source "https://rubygems.org"
-# Hello! This is where you manage which Jekyll version is used to run.
-# When you want to use a different version, change it below, save the
-# file and run `bundle install`. Run Jekyll with `bundle exec`, like so:
-#
-#     bundle exec jekyll serve
-#
-# This will help ensure the proper Jekyll version is running.
-# Happy Jekylling!
-gem "jekyll", "~> 4.4.1"
-# This is the default theme for new Jekyll sites. You may change this to anything you like.
-gem "minima", "~> 2.5"
-# If you want to use GitHub Pages, remove the "gem "jekyll"" above and
-# uncomment the line below. To upgrade, run `bundle update github-pages`.
-# gem "github-pages", group: :jekyll_plugins
-# If you have any plugins, put them here!
+
+# Local preview only -- GitHub Pages builds the site itself.
+# Mirrors the GitHub Pages stack (Jekyll 3.10 + kramdown GFM). The `github-pages`
+# meta-gem is not used because its commonmarker dependency does not support Ruby 4.
+# Run locally with: bundle exec jekyll serve
+gem "jekyll", "~> 3.10"
+gem "kramdown-parser-gfm"
+
 group :jekyll_plugins do
-  gem "jekyll-feed", "~> 0.12"
+  gem "jekyll-remote-theme"
+  gem "jekyll-feed"
+  gem "jekyll-seo-tag"
+  # Runtime dependency of no-style-please. GitHub Pages does not run it, so
+  # LaTeX will NOT render on the live site -- this only satisfies local builds.
+  gem "jektex"
 end
 
 # Windows and JRuby does not include zoneinfo files, so bundle the tzinfo-data gem
@@ -31,3 +29,15 @@ gem "wdm", "~> 0.1", :platforms => [:mingw, :x64_mingw, :mswin]
 # Lock `http_parser.rb` gem to `v0.6.x` on JRuby builds since newer versions of the gem
 # do not have a Java counterpart.
 gem "http_parser.rb", "~> 0.6.0", :platforms => [:jruby]
+
+# Required for `jekyll serve` on Ruby >= 3.0
+gem "webrick"
+
+# Gems removed from Ruby's default set (>= 3.4) that the GitHub Pages
+# Jekyll stack still requires when building locally.
+gem "base64"
+gem "bigdecimal"
+gem "csv"
+gem "logger"
+gem "ostruct"
+gem "rexml"
