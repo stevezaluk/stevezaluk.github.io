@@ -12,6 +12,6 @@ entries:
       - title: LinkedIn
         url: https://www.linkedin.com/in/stevezaluk/
 
-  - title: "Re-writing Linux Userspace"
-    post_list:
-      category: linux-userspace
+#  - title: "sample-section"
+#    post_list:
+#      category: sample-category
