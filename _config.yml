@@ -17,6 +17,14 @@ theme_config:
   show_description: true
   lowercase_titles: true
 
+# Every post uses the theme's post layout unless it says otherwise.
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+
 sass:
   style: compressed
 

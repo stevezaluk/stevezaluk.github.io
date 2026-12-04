@@ -1,5 +1,9 @@
 # Home page menu for the "no style, please!" theme.
 # See https://github.com/riggraz/no-style-please#customize-the-menu
+#
+# Each series is a post category. To add a post to a series, set
+# `category: <name>` in the post's front matter. To add a new series,
+# copy one of the blocks below and change the title and category.
 entries:
   - title: socials
     entries:
@@ -8,9 +12,6 @@ entries:
       - title: LinkedIn
         url: https://www.linkedin.com/in/stevezaluk/
 
-  - title: recent posts
+  - title: "Re-writing Linux Userspace"
     post_list:
-      limit: 5
-      show_more: true
-      show_more_text: See archive...
-      show_more_url: archive.html
+      category: linux-userspace
