@@ -1,0 +1,17 @@
+# Home page menu for the "no style, please!" theme.
+# See https://github.com/riggraz/no-style-please#customize-the-menu
+#
+# Each series is a post category. To add a post to a series, set
+# `category: <name>` in the post's front matter. To add a new series,
+# copy one of the blocks below and change the title and category.
+entries:
+  - title: socials
+    entries:
+      - title: GitHub
+        url: https://github.com/stevezaluk
+      - title: LinkedIn
+        url: https://www.linkedin.com/in/stevezaluk/
+
+#  - title: "sample-section"
+#    post_list:
+#      category: sample-category
